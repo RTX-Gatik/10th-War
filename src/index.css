@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Barlow Condensed', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-body);
+    background-color: #161311;
+    color: #faf5ec;
+    touch-action: none;
+    overscroll-behavior: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(18, 13, 10, 0.92);
+  text-shadow: 0 2px 0 rgba(18, 13, 10, 0.95);
+}
+
+.hud-stroke-sm {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px rgba(18, 13, 10, 0.9);
+  text-shadow: 0 1px 0 rgba(18, 13, 10, 0.9);
+}
+
+/* Custom sleek scrollbar for character dossier on narrow screens */
+.roster-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.roster-scroll::-webkit-scrollbar-track {
+  background: rgba(24, 20, 17, 0.4);
+}
+.roster-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 119, 6, 0.45);
+  border-radius: 3px;
+}
